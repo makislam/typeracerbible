@@ -1,0 +1,136 @@
+.typing-area {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  border: 1px solid #e0e0e0;
+}
+
+.quote-display {
+  margin-bottom: 25px;
+}
+
+.verse-reference {
+  color: #000000;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  text-align: center;
+  letter-spacing: -0.3px;
+}
+
+.text-display {
+  background: #f8f8f8;
+  padding: 25px;
+  border-radius: 8px;
+  font-size: 1.3rem;
+  line-height: 1.8;
+  font-family: 'Georgia', serif;
+  min-height: 150px;
+  user-select: none;
+  border: 1px solid #e0e0e0;
+}
+
+.char {
+  color: #cccccc;
+  position: relative;
+}
+
+.char.correct {
+  color: #000000;
+}
+
+.char.incorrect {
+  color: #ff4444;
+  background-color: rgba(255, 68, 68, 0.1);
+}
+
+.char.current {
+  color: #000000;
+  background-color: rgba(0, 0, 0, 0.1);
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50% {
+    opacity: 1;
+  }
+  51%, 100% {
+    opacity: 0.3;
+  }
+}
+
+.input-section {
+  margin-bottom: 25px;
+}
+
+.typing-input {
+  width: 100%;
+  padding: 15px 20px;
+  font-size: 1.1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  font-family: 'Georgia', serif;
+  background: #ffffff;
+  color: #000000;
+}
+
+.typing-input:focus {
+  outline: none;
+  border-color: #000000;
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.05);
+}
+
+.stats-display {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stat-box {
+  background: #000000;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  color: white;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.stat-big {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+@media (max-width: 768px) {
+  .typing-area {
+    padding: 20px;
+  }
+
+  .text-display {
+    font-size: 1.1rem;
+    padding: 20px;
+  }
+
+  .stats-display {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .stat-box {
+    padding: 15px;
+  }
+
+  .stat-big {
+    font-size: 1.5rem;
+  }
+}
